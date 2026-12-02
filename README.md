@@ -1,1 +1,1 @@
-# versus-ai
+versu
